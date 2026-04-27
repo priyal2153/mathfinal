@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Rank Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div>
+            <h1>Matrix Rank Calculator</h1>
+            <p style="font-size: 0.9rem; color: var(--primary); font-weight: 600; margin-top: 0.2rem;">By Priyal Joshi</p>
+        </div>
+        <button id="themeToggle" class="btn btn-icon" aria-label="Toggle Theme">
+            <svg id="moonIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            <svg id="sunIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+    </header>
+
+    <main class="container">
+        <section class="controls-section card">
+            <div class="dimension-controls">
+                <div class="control-group">
+                    <label>Rows: <span id="rowCount">3</span></label>
+                    <div class="btn-group">
+                        <button id="removeRowBtn" class="btn btn-secondary">-</button>
+                        <button id="addRowBtn" class="btn btn-secondary">+</button>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <label>Columns: <span id="colCount">3</span></label>
+                    <div class="btn-group">
+                        <button id="removeColBtn" class="btn btn-secondary">-</button>
+                        <button id="addColBtn" class="btn btn-secondary">+</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-controls">
+                <button id="randomMatrixBtn" class="btn btn-secondary">Random Fill</button>
+                <button id="clearMatrixBtn" class="btn btn-secondary">Clear</button>
+            </div>
+        </section>
+
+        <section class="matrix-section card">
+            <div id="matrixContainer" class="matrix-grid">
+                <!-- Inputs generated via JS -->
+            </div>
+            <button id="findRankBtn" class="btn btn-primary btn-large">Find Rank</button>
+        </section>
+
+        <section id="resultSection" class="result-section hidden">
+            <h2 class="final-rank-title">Rank of Matrix: <span id="finalRankValue" class="highlight-text"></span></h2>
+            <div class="steps-header">
+                <h3>Step-by-Step Solution</h3>
+                <button id="toggleStepsBtn" class="btn btn-secondary btn-small">Expand All</button>
+            </div>
+            <div id="stepsContainer" class="steps-container">
+                <!-- Steps generated via JS -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
